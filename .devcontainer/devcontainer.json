@@ -1,0 +1,13 @@
+{
+    "name": "node_workspace",
+    "image": "mcr.microsoft.com/vscode/devcontainers/typescript-node",
+    "remoteUser": "node",
+    "features": {
+        "ghcr.io/devcontainers/features/common-utils:2": {
+            "installZsh": false,
+            "username": "node",
+            "userUid": "automatic",
+            "userGid": "automatic"
+        }
+    }
+}
