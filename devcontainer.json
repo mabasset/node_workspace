@@ -1,0 +1,13 @@
+{
+    "name": "node_workspace",
+    "image": "mcr.microsoft.com/vscode/devcontainers/typescript-node:24-bookworm",
+    "remoteUser": "node",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "dsznajder.es7-react-js-snippets",
+                "esbenp.prettier-vscode"
+            ]
+        }
+    }
+}
